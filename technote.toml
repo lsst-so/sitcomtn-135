@@ -13,7 +13,7 @@ license.id = "CC-BY-4.0"
 state = "stable"
 
 [[technote.authors]]
-name.given = "Bryce"
+name.given = "J. Bryce"
 name.family = "Kalmbach"
 internal_id = "kalmbachb"
 orcid = "https://orcid.org/0000-0002-6825-5283"
